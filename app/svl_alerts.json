@@ -1,0 +1,115 @@
+{
+ "v": 1,
+ "checked": 1798272002,
+ "items": [
+  {
+   "id": "bad|2026-12-21|SVL-BAD-NEWS:-check-the-price|03181192",
+   "kind": "bad",
+   "title": "SVL BAD NEWS: check the price",
+   "text": "This notice sounds bad for the share.",
+   "src": "From \"Bowdens Silver Project Response to IPC Statement of Reasons\", 21 Dec 2026 12:07 pm. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03181192",
+   "t": 1797815404
+  },
+  {
+   "id": "drop|2026-12-15|70",
+   "kind": "drop",
+   "title": "SVL DOWN 77% today",
+   "text": "Now 2.9 cents, down 76.8% since yesterday's close. Check SVL's news.",
+   "src": "Alert only, not advice.",
+   "url": "",
+   "t": 1797312901,
+   "step": 70
+  },
+  {
+   "id": "bad|2026-12-15|SVL-BAD-NEWS:-approval-looks-like-a-NO|03178807",
+   "kind": "bad",
+   "title": "SVL BAD NEWS: approval looks like a NO",
+   "text": "The answer is out and it looks like a NO: planning commission's decision on the Bowdens Project. The price could fall hard. Check it now.",
+   "src": "From \"Bowdens Silver Project Approvals Process Update\", 15 Dec 2026 9:11 am. Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178807",
+   "t": 1797286260
+  },
+  {
+   "id": "big|2026-12-10|SVL-MAKE-OR-BREAK:-answer-1-day-overdue|03171064",
+   "kind": "big",
+   "title": "SVL MAKE OR BREAK: answer 1 day overdue",
+   "text": "Planning commission's decision on the Bowdens Project: 1 day late, so it could land any day. If the answer is no, a small company's price can halve or worse in a day.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171064",
+   "t": 1796853600
+  },
+  {
+   "id": "big|2026-12-09|SVL-MAKE-OR-BREAK:-TODAY|03171064",
+   "kind": "big",
+   "title": "SVL MAKE OR BREAK: TODAY",
+   "text": "Planning commission's decision on the Bowdens Project: due today. If the answer is no, a small company's price can halve or worse in a day.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171064",
+   "t": 1796767200
+  },
+  {
+   "id": "big|2026-12-08|SVL-MAKE-OR-BREAK:-TOMORROW|03171064",
+   "kind": "big",
+   "title": "SVL MAKE OR BREAK: TOMORROW",
+   "text": "Planning commission's decision on the Bowdens Project: due tomorrow. If the answer is no, a small company's price can halve or worse in a day.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171064",
+   "t": 1796680800
+  },
+  {
+   "id": "big|2026-12-06|SVL-MAKE-OR-BREAK:-3-days|03171064",
+   "kind": "big",
+   "title": "SVL MAKE OR BREAK: 3 days",
+   "text": "Planning commission's decision on the Bowdens Project: due in 3 days, by 9 Dec. If the answer is no, a small company's price can halve or worse in a day.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171064",
+   "t": 1796508000
+  },
+  {
+   "id": "news|2026-11-26|SVL:-new-shares-answer-is-out|03171188",
+   "kind": "news",
+   "title": "SVL: new shares answer is out",
+   "text": "The answer on the new shares is out. Read it and check the price.",
+   "src": "From \"Results of Annual General Meeting\", 26 Nov 2026 12:34 pm. Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03171188",
+   "t": 1795656840
+  },
+  {
+   "id": "note|2026-11-26|SVL-new-shares:-TODAY|03156817",
+   "kind": "note",
+   "title": "SVL new shares: TODAY",
+   "text": "Share sale to raise money, which needs a shareholder vote: due today. New shares are often sold cheap, which can pull the price down.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156817",
+   "t": 1795644000
+  },
+  {
+   "id": "big|2026-11-25|SVL-MAKE-OR-BREAK:-14-days|03159769",
+   "kind": "big",
+   "title": "SVL MAKE OR BREAK: 14 days",
+   "text": "Planning commission's decision on the Bowdens Project: due in 14 days, by 9 Dec. If the answer is no, a small company's price can halve or worse in a day.\nAlso: new shares, due tomorrow.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03159769",
+   "t": 1795557600
+  },
+  {
+   "id": "note|2026-11-23|SVL-new-shares:-3-days|03156817",
+   "kind": "note",
+   "title": "SVL new shares: 3 days",
+   "text": "Share sale to raise money, which needs a shareholder vote: due in 3 days, by 26 Nov. New shares are often sold cheap, which can pull the price down.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156817",
+   "t": 1795384800
+  },
+  {
+   "id": "note|2026-11-12|SVL-new-shares:-14-days|03156817",
+   "kind": "note",
+   "title": "SVL new shares: 14 days",
+   "text": "Share sale to raise money, which needs a shareholder vote: due in 14 days, by 26 Nov. New shares are often sold cheap, which can pull the price down.",
+   "src": "Written later from the notices, so it was not sent on the day. Alert only, not advice.",
+   "url": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03156817",
+   "t": 1794434400
+  }
+ ]
+}

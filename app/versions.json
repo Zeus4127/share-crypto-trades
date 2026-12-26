@@ -1,0 +1,22 @@
+{
+ "sharecrypto": {
+  "name": "Share/Crypto Trades",
+  "versionCode": 18,
+  "versionName": "1.9.5",
+  "url": "https://zeus4127.github.io/share-crypto-trades/app/ShareCryptoTrades.apk",
+  "file": "ShareCryptoTrades.apk",
+  "size": 8810025,
+  "sha256": "c02e7099432274212cf509a928a7e0e92ced5293487885383b0ccc6ef8fbf213",
+  "built": "2026-12-09 15:25"
+ },
+ "svl": {
+  "name": "SVL ASX",
+  "versionCode": 23,
+  "versionName": "3.8",
+  "url": "https://zeus4127.github.io/share-crypto-trades/app/SVL_ASX.apk",
+  "file": "SVL_ASX.apk",
+  "size": 726701,
+  "sha256": "4513f7423a9f0517bcd89490ca52de2a4856fe290e599f43139d6106e99b9f65",
+  "built": "2026-12-25 21:31"
+ }
+}
